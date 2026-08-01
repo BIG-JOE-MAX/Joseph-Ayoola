@@ -77,8 +77,8 @@ I'm an aspiring Cybersecurity Analyst from Nigeria with a passion for protecting
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME
-- 🎯 TryHackMe: https://tryhackme.com/p/YOUR-TRYHACKME-USERNAME
+- 💼 LinkedIn: https://www.linkedin.com/in/joseph-ayoola-peters
+- 🎯 TryHackMe: https://tryhackme.com/p/josephayoola518
 
 ---
 
